@@ -1,0 +1,18 @@
+# Kubernetes secrets
+deployment/secret.yaml
+deployment-local/secret.yaml
+
+# AWS credentials
+.aws/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local files
+.DS_Store
+.vscode/
